@@ -1,21 +1,22 @@
 # Zen Launcher
 
-A Minecraft: Java Edition launcher for iOS based on [Zenith Launcher](https://github.com) (and upstream [PojavLauncher](https://github.com)). Zen Launcher's goal is to modernize Minecraft: Java Edition launchers for iOS with a refreshed, cleaner user interface.
+A simplified Minecraft: Java Edition launcher for iOS based on [Zenith Launcher](https://github.com) (and upstream [PojavLauncher](https://github.com)). Zen Launcher's goal is to strip away clutter and simplify the Minecraft: Java Edition launcher experience on iOS.
 
 > [!WARNING]
-> **TL;DR — Proof of Concept / Work in Progress:** This repository is an early WIP fork focused on UI redesign and experimentation. Expect incomplete features and frequent changes.
+> **TL;DR — Proof of Concept / Work in Progress:** This repository is an early WIP fork focused on UI simplification and experimentation. Expect incomplete features and frequent changes.
 
 ## What Zen Launcher Aims to Do
 
-* **Modernized Interface:** Redesigning the launcher screens for cleaner navigation and layout on iPhone and iPad.
+* **Simplified Interface:** Streamlining launcher screens into clean, uncluttered layouts for iPad and iPhone.
 * **Core Compatibility:** Inheriting iOS runtime and renderer support from Zenith Launcher (Java 8, 17, 21, and 25, plus Zinc/Mesa, LTW, and Vulkan paths).
-* **Lightweight Experience:** Keeping UI updates smooth and responsive on mobile devices.
+* **Lightweight Experience:** Keeping screens responsive and low-overhead without heavy visual effects.
 
 ## To-Do / Roadmap
 
 - [x] Fork Zenith Launcher and set up repository documentation
-- [ ] Design modernized UI wireframes and screen layouts
-- [ ] Redesign main launcher and version selection screens
+- [x] Design simplified main menu UI layout
+- [ ] Design secondary screens (Version Picker, Account Login, and Settings)
+- [ ] Implement simplified main menu and version selection screens
 - [ ] Refresh account and profile management views
 - [ ] Reorganize settings and renderer configuration menus
 - [ ] Optimize layout responsiveness across iPad and iPhone screen sizes
